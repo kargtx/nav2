@@ -1,0 +1,11 @@
+100000=English
+1=sxDrive
+10=Disable xDrive (100% RWD)
+11=Enable xDrive (Stock AWD)
+12=Refresh Status
+13=sxDrive (F-Series):
+14=Operation Instructions
+15=F-Series: works with ignition ON or engine running
+20=1. Switch ignition ON or start the engine.
+21=2. Press 'Disable xDrive' to engage 100% RWD mode.
+22=3. Press 'Enable xDrive' to restore stock AWD mode at any time.

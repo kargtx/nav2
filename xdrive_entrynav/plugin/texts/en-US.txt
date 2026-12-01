@@ -1,0 +1,11 @@
+100000=English
+1=sxDrive
+10=Disable AWD (100% RWD Mode)
+11=Enable AWD (Stock AWD Mode)
+12=Refresh Status
+13=Current Drive Mode Status:
+14=Operation Instructions
+15=G-Series: switch mode strictly with engine OFF!
+20=1. Park vehicle safely (Gearbox in P).
+21=2. Turn engine OFF. Press START button 3 times WITHOUT brake (Diagnostic Mode).
+22=3. Press 'Disable AWD' to command VTG into 100% RWD mode.

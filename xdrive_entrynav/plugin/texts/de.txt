@@ -1,0 +1,11 @@
+100000=German
+1=sxDrive
+10=Allrad deaktivieren (100% RWD)
+11=Allrad aktivieren (AWD Serie)
+12=Status aktualisieren
+13=Aktueller Antriebsmodus:
+14=Bedienungsanleitung
+15=G-Serie: Umschaltung nur bei ausgeschaltetem Motor!
+20=1. Fahrzeug parken (Getriebe in Position P).
+21=2. Motor AUS. START-Taste 3x OHNE Bremse drücken (Diagnosemodus).
+22=3. 'Allrad deaktivieren' drücken, um VTG in 100% RWD zu schalten.

@@ -1,0 +1,11 @@
+100000=German
+1=sxDrive
+10=xDrive deaktivieren (100% RWD)
+11=xDrive aktivieren (AWD Serie)
+12=Status aktualisieren
+13=sxDrive (F-Serie):
+14=Anleitung
+15=F-Serie: funktioniert bei Zündung oder laufendem Motor
+20=1. Zündung einschalten oder Motor starten.
+21=2. 'xDrive deaktivieren' drücken für 100% RWD.
+22=3. 'xDrive aktivieren' drücken für Allradbetrieb.

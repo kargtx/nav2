@@ -1,0 +1,10 @@
+100000=German
+1=sxDrive
+10=xDrive deaktivieren (100% RWD)
+12=Status aktualisieren
+13=sxDrive (G-Serie):
+14=Anleitung
+15=G-Serie: nur im Diagnosemodus bei ausgeschaltetem Motor!
+20=1. Fahrzeug in P abstellen, Motor ausschalten.
+21=2. START-Knopf 3 Mal OHNE Bremse drücken (Diagnosemodus).
+22=3. 'xDrive deaktivieren' drücken. Allrad aktiviert sich nach Ruhephase automatisch.

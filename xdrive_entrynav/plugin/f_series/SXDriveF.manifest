@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin>
+	<name>SXDriveF</name>
+	<type>App</type>
+	<file>{pluginDir}/SXDriveF</file>
+	<config>
+		<autoStart>yes</autoStart>
+		<dependencies>
+			<pluginAppConnector>
+				<type>Etch</type>
+				<id>212</id>
+				<asyncCallbacks>yes</asyncCallbacks>
+			</pluginAppConnector>
+		</dependencies>
+		<parameters>
+			<DescFile>{pluginDir}/SXDriveF.xml</DescFile>
+			<TextDBFile>{pluginDir}/SXDriveF_ALL_Texts.zip</TextDBFile>
+			<ImageDBFile>{pluginDir}/SXDriveF_ALL_Images.zip</ImageDBFile>
+		</parameters>
+	</config>
+</plugin>

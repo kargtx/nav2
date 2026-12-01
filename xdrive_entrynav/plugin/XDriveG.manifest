@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin>
+	<name>XDriveG</name>
+	<type>App</type>
+	<file>{pluginDir}/XDriveG</file>
+	<config>
+		<autoStart>yes</autoStart>
+		<dependencies>
+			<pluginAppConnector>
+				<type>Etch</type>
+				<id>212</id>
+				<asyncCallbacks>yes</asyncCallbacks>
+			</pluginAppConnector>
+		</dependencies>
+		<parameters>
+			<DescFile>{pluginDir}/XDriveG.xml</DescFile>
+			<TextDBFile>{pluginDir}/XDriveG_ALL_Texts.zip</TextDBFile>
+			<ImageDBFile>{pluginDir}/XDriveG_ALL_Images.zip</ImageDBFile>
+		</parameters>
+	</config>
+</plugin>

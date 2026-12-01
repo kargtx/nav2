@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pluginApps>
+  <pluginApp applicationType="Custom" applicationWeight="185" entryButtonFocusID="32755" insertAfterFocusID="2270" insertStateID="20" text="BoostDeck">
+    <comment>Live Boost &amp; Engine Telemetry Dashboard for BMW EntryNav2</comment>
+    <entryButton action="2" id="1" model="3" imageModel="4" previewModel="13">
+      <properties/>
+    </entryButton>
+    <actions>
+      <raAction id="2"/>
+      <raAction id="21"/>
+      <raAction id="22"/>
+      <raAction id="23"/>
+    </actions>
+    <models>
+      <textIdModel id="3" textId="1"><synonyms/></textIdModel>
+      <imageIdModel id="4" imageId="58001"/>
+      <raPreviewModel id="13" modelType="StatePreview" previewState="10"/>
+      <textIdModel id="31" textId="10"><synonyms/></textIdModel>
+      <textIdModel id="32" textId="11"><synonyms/></textIdModel>
+      <textIdModel id="33" textId="12"><synonyms/></textIdModel>
+      <raDataModel id="40"/>
+      <raDataModel id="41"/>
+      <raDataModel id="42"/>
+      <raDataModel id="43"/>
+      <raDataModel id="44"/>
+    </models>
+    <events>
+      <focusEvent id="50" target="10"/>
+    </events>
+    <hmiStates>
+      <hmiState id="10" text="BoostDeck" textModel="3">
+        <components>
+          <label id="60" model="40"/>
+          <separator id="61"/>
+          <label id="62" model="41"/>
+          <label id="63" model="42"/>
+          <label id="64" model="43"/>
+          <label id="65" model="44"/>
+          <separator id="66"/>
+          <button action="21" id="70" model="31" text="Start / Pause Live"/>
+          <button action="22" id="71" model="32" text="Refresh Now"/>
+          <button action="23" id="72" model="33" text="Reset Peak Boost"/>
+        </components>
+      </hmiState>
+    </hmiStates>
+  </pluginApp>
+</pluginApps>

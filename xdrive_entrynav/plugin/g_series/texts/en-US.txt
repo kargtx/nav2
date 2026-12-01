@@ -1,0 +1,10 @@
+100000=English
+1=sxDrive
+10=Disable xDrive (100% RWD)
+12=Refresh Status
+13=sxDrive (G-Series):
+14=Operation Instructions
+15=G-Series: strictly requires Diagnostic Mode with engine OFF!
+20=1. Park vehicle in P, turn engine OFF.
+21=2. Press START button 3 times WITHOUT brake pedal (Diagnostic Mode).
+22=3. Press 'Disable xDrive'. AWD re-enables automatically after sleep cycle / next start.

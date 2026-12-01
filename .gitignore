@@ -1,0 +1,55 @@
+# Build & toolchain artifacts
+__pycache__/
+*.py[cod]
+*.o
+*.d
+*.a
+*.so
+*.exe
+*.dll
+build/
+dist/
+out/
+
+# Archives, packages & captures
+*.tar
+*.tar.gz
+*.tgz
+*.apk
+*.pcapng
+*.bin
+*.log
+
+# Android / Gradle
+android_app/.gradle/
+android_app/.kotlin/
+android_app/local.properties
+android_app/build/
+android_app/app/build/
+android_app/app/src/main/assets/*.tar
+android_app/app/src/main/assets/*.tgz
+
+# CarPlay EntryNav2 build & downloaded third-party deps
+carplay_entrynav/cp-entrynav
+carplay_entrynav/cp-trial
+carplay_entrynav/cp-check
+carplay_entrynav/third_party/
+carplay_entrynav/tests/test_cp_*
+carplay_entrynav/tests/test_iap2*
+carplay_entrynav/tests/test_usb_carplay*
+carplay_entrynav/tests/test_evo_irq_guard*
+
+# External reference clones & HU dumps
+AA-EntryNav/
+aa-entrynav-0.1.8/
+ref_carplayd/
+ref_nbt_aa/
+ref_ocbm/
+scpfiles/
+sxdrive/
+
+# Scratch / temporary debug files
+scratch_*.py
+parse_failed*.py
+hsfz_frames*.txt
+ui_dump*.xml

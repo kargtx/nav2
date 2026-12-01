@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pluginApps>
+  <pluginApp applicationType="Custom" applicationWeight="180" entryButtonFocusID="32754" insertAfterFocusID="2270" insertStateID="20" text="Fault Codes">
+    <comment>Engine &amp; Gearbox Fault Codes Reader for BMW EntryNav2</comment>
+    <entryButton action="2" id="1" model="3" imageModel="4" previewModel="13">
+      <properties/>
+    </entryButton>
+    <actions>
+      <raAction id="2"/>
+      <raAction id="21"/>
+      <raAction id="22"/>
+      <raAction id="23"/>
+    </actions>
+    <models>
+      <textIdModel id="3" textId="1"><synonyms/></textIdModel>
+      <imageIdModel id="4" imageId="57001"/>
+      <raPreviewModel id="13" modelType="StatePreview" previewState="10"/>
+      <textIdModel id="31" textId="10"><synonyms/></textIdModel>
+      <textIdModel id="32" textId="11"><synonyms/></textIdModel>
+      <textIdModel id="33" textId="12"><synonyms/></textIdModel>
+      <raDataModel id="40"/>
+      <raDataModel id="41"/>
+      <raDataModel id="42"/>
+      <raDataModel id="43"/>
+      <raDataModel id="44"/>
+      <raDataModel id="45"/>
+      <raDataModel id="46"/>
+    </models>
+    <events>
+      <focusEvent id="50" target="10"/>
+    </events>
+    <hmiStates>
+      <hmiState id="10" text="Fault Codes" textModel="3">
+        <components>
+          <label id="60" model="40"/>
+          <separator id="61"/>
+          <button action="21" id="62" model="31" text="Read DME Faults"/>
+          <button action="22" id="63" model="32" text="Read Gearbox (EGS) Faults"/>
+          <button action="23" id="64" model="33" text="Clear DME Faults"/>
+          <separator id="65"/>
+          <label id="70" model="41"/>
+          <label id="71" model="42"/>
+          <label id="72" model="43"/>
+          <label id="73" model="44"/>
+          <label id="74" model="45"/>
+          <label id="75" model="46"/>
+        </components>
+      </hmiState>
+    </hmiStates>
+  </pluginApp>
+</pluginApps>
